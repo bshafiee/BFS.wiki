@@ -1,6 +1,6 @@
 Welcome to the BFS wiki!
 
- BFS is a distributed, scalable, replicated in-memory filesystem. BFS provides a posix compatible interface and can be mounted under any directory and be used same as a traditional filesystem such as Ext4 or NTFS. 
+ BFS is a distributed, scalable, replicated in-memory filesystem. BFS provides a POSIX compatible interface and can be mounted under any directory and be used same as a traditional filesystem such as Ext4 or NTFS. 
 
 
 # Installation
@@ -8,11 +8,11 @@ BFS can be used in three different modes:
 
 1. STANDALONE
 
-  In this mode BFS is only an in-memory filesystem and data are not backed anywhere; therefore, data kept in BFS are not persistant and after unmount there is no trace of your data.
+  In this mode BFS is only an in-memory filesystem and data are not backed anywhere; therefore, data kept in BFS are not persistent and after unmount there is no trace of your data.
 
 2. STANDALONE_SWIFT
 
-  This mode is similar to STANDALONE mode; howerver, data are backed on a swift storage as well. In order to use this mode, it is necessary to provide a working configuration for Swift backend storage. 
+  This mode is similar to STANDALONE mode; however, data are backed on a swift storage as well. In order to use this mode, it is necessary to provide a working configuration for Swift backend storage. 
 
 3. DISTRIBUTED
 
@@ -134,7 +134,7 @@ By this point you should have met all the dependencies of BFS. You can Download 
 #BFS Configuration file:
 Configuration of BFS are kept in "config" file: 
 
-    #Mode determines wether to operate in DISTRIBUTED, STANDALONE_SWIFT or STANDALONE mode 
+    #Mode determines whether to operate in DISTRIBUTED, STANDALONE_SWIFT or STANDALONE mode 
     mode = STANDALONE
     #Swift Authentication info
     username = admin
