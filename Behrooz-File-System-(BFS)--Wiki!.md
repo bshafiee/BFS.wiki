@@ -41,8 +41,8 @@ In order to patch fuse module, you will need kernel headers as well:
 
     sudo apt-get install linux-headers-$(uname -r)
 
-POCO
- poco libraries can be downloaded and installed directly form POCO website:
+#POCO
+ POCO libraries can be downloaded and installed directly form POCO website:
 
      wget http://pocoproject.org/releases/poco-1.4.7/poco-1.4.7p1.tar.gz
      tar -xzvf poco*
@@ -52,7 +52,7 @@ POCO
      sudo make install
 
 
-fuse
+#fuse
 Fuse  2.9.3 can be downloaded and installed using the following commands:
 
     wget http://iweb.dl.sourceforge.net/project/fuse/fuse-2.X/2.9.3/fuse-2.9.3.tar.gz; tar -xzvf fuse*
