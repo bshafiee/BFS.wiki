@@ -127,9 +127,9 @@ Type ntpq -p to see servers you are syncing with. Type date again to see if the 
 #BFS
 By this point you should have met all the dependencies of BFS. You can Download and compile BFS using the following commands:
 
-   git clone https://github.com/bshafiee/BFS.git
-   cd BFS
-   make all -j 4
+    git clone https://github.com/bshafiee/BFS.git
+    cd BFS
+    make all -j 4
 
 #BFS Configuration file:
 Configuration of BFS are kept in "config" file: 
