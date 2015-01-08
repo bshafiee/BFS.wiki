@@ -117,6 +117,16 @@ Remember after running zookeeper server for the first time you need to create /B
     make all -j 4
     sudo make install
 
+You can load pf_ring module using the following command and configuration:
+
+    sudo modprobe pf_ring enable_tx_capture 0 quick_mode 1 min_num_slots 8192
+
+and then check if it is loaded:
+
+    sudo lsmod|grep pf_ring
+
+
+
 #NTP 
  In distributed mode it's beneficial to synchronize nodes using ntp.
 
