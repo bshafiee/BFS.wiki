@@ -44,7 +44,7 @@ In order to patch fuse module, you will need kernel headers as well:
 #POCO
  POCO libraries can be downloaded and installed directly form POCO website:
 
-     wget http://pocoproject.org/releases/poco-1.4.7/poco-1.4.7p1.tar.gz
+     wget http://pocoproject.org/releases/poco-1.6.0/poco-1.6.0.tar.gz
      tar -xzvf poco*
      cd poco*
      ./configure --config=Linux --omit=Data/ODBC,Data/MySQL,Zip,NetSSL_OpenSSL,Crypto  --no-tests --no-samples --no-wstring
